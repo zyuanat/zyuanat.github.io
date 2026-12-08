@@ -46,6 +46,36 @@ My current research interests focus on **Post-Training of Large Language Models 
 
 # 📝 Publications 
 
+- [Evaluating LLMs on Conversational Text-to-SQL under Chain Ambiguity and Intent Drift](https://arxiv.org/abs/2608.29543)
+
+  Yujia Liu, Jiayan Lin, Zijin Hong, **Zheng Yuan**, Shengyuan Chen, Hao Chen, Qinggang Zhang, Xiao Huang, Feiran Huang
+
+  *EMNLP 2026 Main*
+
+- [Toward Native Multimodal Modeling: A Roadmap](https://arxiv.org/abs/2605.25343)
+
+  Siyu An, Junru Lu, Junnan Dong, Qiufeng Wang, Yinghui Li, Weizhi Fei, Zichao Yu, **Zheng Yuan**, Biao Liu, Haopeng Wang, Renzhao Liang, Yixuan Yang, Yunhang Shen, Bo Ke, Keyu Chen, Linhao Luo, Difan Zou, Xiao Huang, Di Yin, Ruizhi Qiao, Xing Sun
+
+  *EMNLP 2026 Findings*
+
+- [Towards Reliable AI Data Scientists: Data Agents with Workflow Harnesses](https://arxiv.org/abs/2609.35255)
+
+  Huachi Zhou, Yujing Zhang, Jiahe Du, Jiacheng Cai, Zijin Hong, Chuang Zhou, **Zheng Yuan**, Qinggang Zhang, Qing Li, Xiao Huang
+
+  *arXiv Preprint*
+
+- [CrossModalQA: A Cross-modal and Multi-hop Benchmark for Multimodal Retrieval-augmented Generation](https://arxiv.org/abs/2609.05518)
+
+  Jiacheng Cai, Zijin Hong, **Zheng Yuan**, Huachi Zhou, Qinggang Zhang, Xiao Huang
+
+  *arXiv Preprint*
+
+- [Are These Modules Worth Their Cost? A Paradigm-Level Accuracy-Cost Analysis of In-context Learning Text-to-SQL](https://arxiv.org/abs/2608.28432)
+
+  Jiayan Lin, Yujia Liu, Zijin Hong, **Zheng Yuan**, Yilin Xiao, Hao Chen, Qinggang Zhang, Xiao Huang, Feiran Huang
+
+  *WSDM 2027*
+
 - Collision to Cognition: Hash-Driven Graph Construction for Efficient RAG
 
   Chuang Zhou, **Zheng Yuan**, Linhao Luo, Zhaozhuo Xu, Yilin Xiao, Junnan Dong, Siyu An, Di Yin, Xing Sun, Xiao Huang
@@ -57,6 +87,12 @@ My current research interests focus on **Post-Training of Large Language Models 
   Linfeng Gao, Qinggang Zhang, Baolong Bi, Bo Zeng, **Zheng Yuan**, Zerui Chen, Zhimin Wei, Shenghua Liu, Linlong Xu, Longyue Wang, Weihua Luo, Jinsong Su
 
   *ACL 2026 Findings*
+
+- [MoG: Mixture of Experts for Graph-based Retrieval-Augmented Generation](https://arxiv.org/abs/2605.31010)
+
+  **Zheng Yuan**, Chuang Zhou, Linhao Luo, Siyu An, Di Yin, Xing Sun, Xiao Huang
+
+  *arXiv Preprint*
 
 - [Deep Tabular Research via Continual Experience-Driven Execution](https://arxiv.org/pdf/2603.09151)
 
