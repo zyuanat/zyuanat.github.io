@@ -27,8 +27,14 @@ My current research interests focus on **Post-Training of Large Language Models 
 <span class='anchor' id='-news'></span>
 # 🔥 News
 
+- *2026.11*: 🎉🎉 Our paper **"Are These Modules Worth Their Cost? A Paradigm-Level Accuracy-Cost Analysis of In-context Learning Text-to-SQL"** has been accepted to WSDM 2027.
+- *2026.09*: 🔥🔥 Our survey **"Towards Reliable AI Data Scientists: Data Agents with Workflow Harnesses"** has been released.
+- *2026.08*: 🎉🎉 Our paper **"Evaluating LLMs on Conversational Text-to-SQL under Chain Ambiguity and Intent Drift"** has been accepted to the EMNLP 2026 Main Conference.
+- *2026.08*: 🎉🎉 Our survey **"Toward Native Multimodal Modeling: A Roadmap"** has been accepted to EMNLP 2026 Findings.
+- *2026.05*: 🎉🎉 Our paper **"ErrorLLM: Modeling SQL Errors for Text-to-SQL Refinement"** has been accepted to KDD 2026.
 - *2026.04*: 🎉🎉 Our paper **"Collision to Cognition: Hash-Driven Graph Construction for Efficient RAG"** is accepted by ACL 2026 Main Conference.
 - *2026.04*: 🎉🎉 Our paper **"Beyond Black-Box Interventions: Latent Probing for Faithful Retrieval-Augmented Generation"** is accepted by ACL 2026 Findings.
+- *2026.02*: 🔥🔥 Our survey **"Graph-based Agent Memory: Taxonomy, Techniques, and Applications"** has been released.
 - *2025.11*: 🎉🎉 Our paper **"You Don't Need Pre-built Graphs for RAG: Retrieval Augmented Generation with Adaptive Reasoning Structures"** is accepted by AAAI 2026.
 - *2025.10*: 🎉🎉 Our paper **"Knapsack Optimization-based Schema Linking for LLM-based Text-to-SQL Generation"** is accepted by ICDE 2026.
 - *2025.09*: 🎉🎉 Our paper **"Neuro-symbolic Entity Alignment via Variational Inference"** is accepted by NeurIPS 2025.
